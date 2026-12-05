@@ -62,12 +62,12 @@ export const JOURNEY = [
 ];
 
 export const CERTS = [
-  ['MongoDB', 'Associate Developer'],
-  ['Oracle', 'Java Foundations Associate'],
-  ['Microsoft', 'GitHub Foundations'],
-  ['Google Cloud', 'Career Launchpad — Data Analytics'],
-  ['Cisco', 'JavaScript Essentials 1 & 2'],
-  ['Cisco', 'Python & Intro to Data Science'],
-  ['Certiport · Pearson', 'HTML & CSS'],
-  ['CLA', 'Programming Essentials in C / C++'],
+  ['Google Workspace', 'Bring AI to Work Workshop'],
+  ['Elewayte', 'Professional Career Counselling Webinar'],
+  ['Unstop', 'Intellecthon 2K25 – National Level Hackathon'],
+  ['Udemy', 'The Complete JavaScript Course 2025'],
+  ['Sharda University', 'Three Days Python Workshop'],
+  ['Sharda University', 'Internal Smart India Hackathon 2025'],
+  ['Sharda University', 'Innovate Bharat Hackathon 2026'],
+  ['Tech Zephyr', 'ML Hackathon – Special Mention'],
 ];
